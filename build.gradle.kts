@@ -4,6 +4,14 @@ plugins {
 
     // The following line allows to load io.gatling.gradle plugin and directly apply it
     id("io.gatling.gradle") version "3.13.1.2"
+    id("org.owasp.dependencycheck") version "12.2.2"
+}
+
+dependencyCheck {
+    formats = listOf("HTML", "SARIF")
+    providers.gradleProperty("datafeed.url").orNull?.let {
+        nvd.datafeedUrl = it
+    }
 }
 
 gatling {
