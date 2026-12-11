@@ -31,7 +31,7 @@ repositories {
 dependencies {
     gatling("org.postgresql:postgresql:42.7.15")
 
-    gatling(platform("org.http4k:http4k-bom:5.12.0.0"))
+    gatling(platform("org.http4k:http4k-bom:6.61.0.0"))
     gatling("org.http4k:http4k-core")
     gatling("org.http4k:http4k-server-undertow")
     gatling("org.http4k:http4k-client-apache")
