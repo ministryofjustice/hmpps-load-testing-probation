@@ -4,7 +4,7 @@ plugins {
 
     // The following line allows to load io.gatling.gradle plugin and directly apply it
     id("io.gatling.gradle") version "3.17.0"
-    id("org.owasp.dependencycheck") version "12.2.2"
+    id("org.owasp.dependencycheck") version "13.1.0"
 }
 
 dependencyCheck {
