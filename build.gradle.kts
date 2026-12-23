@@ -9,6 +9,7 @@ plugins {
 
 dependencyCheck {
     formats = listOf("HTML", "SARIF")
+    outputDirectory.set(layout.buildDirectory.dir("reports"))
     providers.gradleProperty("datafeed.url").orNull?.let {
         nvd.datafeedUrl = it
     }
@@ -21,7 +22,7 @@ gatling {
 }
 
 java {
-    toolchain.languageVersion.set(JavaLanguageVersion.of(21))
+    toolchain.languageVersion.set(JavaLanguageVersion.of(25))
 }
 
 repositories {
