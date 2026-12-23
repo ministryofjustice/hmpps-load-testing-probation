@@ -15,5 +15,7 @@
     "labels": ["cve"]
   },
   "platformCommit": "enabled",
-  "dependencyDashboard": true
+  "dependencyDashboard": {
+    "enabled": true
+  }
 }
